@@ -1,0 +1,9 @@
+version: 1
+
+strategy: dockerfile
+port: 8080
+public: true
+cpu: 250
+memory: 512
+instances: 1
+health_path: /healthz
