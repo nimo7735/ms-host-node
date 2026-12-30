@@ -1,6 +1,6 @@
 # ms-host-node
 
-Lightweight container running `nginx-light` + `sing-box` (VLESS over WebSocket) designed for low-memory PaaS platforms (e.g. 0.25 vCPU / 512 MB RAM such as Ghaymah Cloud or Docker-based hosts).
+Lightweight container running official `nginx` (Debian bookworm) + `sing-box` (VLESS over WebSocket) designed for low-memory PaaS platforms (e.g. 0.25 vCPU / 512 MB RAM such as Ghaymah Cloud or Docker-based hosts).
 
 No secrets, UUIDs, or IPs are stored in this repository or built into the image. All sensitive parameters are injected at runtime via environment variables.
 

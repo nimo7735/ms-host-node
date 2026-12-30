@@ -123,7 +123,7 @@ shutdown() {
     exit 0
 }
 
-trap shutdown TERM INT
+trap shutdown TERM INT QUIT
 
 # Start sing-box first and wait until listening before opening nginx (clean cold start)
 start_singbox
